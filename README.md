@@ -1,4 +1,4 @@
-# ECE6530---Final-Project (Group 9)
+# ECE6530 - Final Project (Group 9)
 
 Instructions for running code:
 
